@@ -5,12 +5,13 @@
   "main": "index.js",
   "scripts": {
     "---APP---": "...",
-    "start": "node app.js",
-    "dev": "nodemon app.js",
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "---GIT---": "...",
     "git": "git add . && git commit -m",
-    "postgit": "git pull && git push"
+    "postgit": "git pull && git push",
+    "preinstall": "node dist/setup.js"
   },
   "author": "",
   "license": "ISC",
